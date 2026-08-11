@@ -1,0 +1,15 @@
+# Maven dependency manifest
+#
+# The authoritative dependency declaration is pom.xml. Download all project
+# dependencies and Maven plugins into the local Maven cache with:
+#
+#   mvn dependency:go-offline
+#
+# Compile/package (also downloads missing dependencies automatically):
+#
+#   mvn clean package
+
+com.lmax:disruptor:4.0.0
+
+# Direct JAR download:
+# https://repo.maven.apache.org/maven2/com/lmax/disruptor/4.0.0/disruptor-4.0.0.jar
